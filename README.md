@@ -6,7 +6,7 @@
 
 تطبيق أندرويد عربي يجمع مواقيت الصلاة والقرآن الكريم والأذكار، دون إعلانات ودون حساب.
 
-**[⬇ تنزيل التطبيق (APK، ‏51 ميغابايت)](https://github.com/mohammed-kharroub/salati-wa-mushafi/releases/latest/download/salati-wa-mushafi.apk)**
+**[⬇ تنزيل التطبيق (APK، ‏54 ميغابايت)](https://github.com/mohammed-kharroub/salati-wa-mushafi/releases/latest/download/salati-wa-mushafi.apk)**
 
 > هذه نسخة تجريبية. قارن المواقيت بمواقيت مسجدك قبل الاعتماد عليها.
 
@@ -23,7 +23,7 @@
 ## المميزات
 
 - **مواقيت الصلاة:** عدّ تنازلي للصلاة القادمة، والأذان، وتذكير قبل الصلاة، و14 طريقة حساب، ومواقيت الشهر، والتاريخ الهجري
-- **القرآن الكريم:** المصحف كاملاً دون إنترنت، مع البحث والعلامات والوضع الليلي والتفسير الميسر
+- **القرآن الكريم:** المصحف كاملاً دون إنترنت، مع التفسير الميسر والبحث والعلامات والوضع الليلي
 - **التلاوات:** ثمانية قراء، مع إمكان تنزيل السور للاستماع دون إنترنت
 - **الأذكار:** أذكار الصباح والمساء من حصن المسلم، مع عدّاد وتخريج لكل ذكر
 - **القبلة:** بوصلة تبيّن اتجاه القبلة
@@ -47,7 +47,7 @@
 
 ## الخصوصية
 
-لا إعلانات ولا تتبع ولا حساب. يُستعمل موقعك داخل هاتفك فقط، ولا يُرسَل إلى أي جهة. يتصل التطبيق بالإنترنت للتلاوات والتفسير والبحث عن المدن، وعندها ترى تلك الخدمات عنوان IP الخاص بك.
+لا إعلانات ولا تتبع ولا حساب. يُستعمل موقعك داخل هاتفك فقط، ولا يُرسَل إلى أي جهة. يتصل التطبيق بالإنترنت للتلاوات والبحث عن المدن، وعندها ترى تلك الخدمات عنوان IP الخاص بك.
 
 ## الإبلاغ عن مشكلة
 
@@ -55,9 +55,9 @@
 
 ## المصادر
 
-- نص القرآن: [مشروع تنزيل](https://tanzil.net)
-- التلاوات: [everyayah.com](https://everyayah.com)
-- التفسير الميسر: [alquran.cloud](https://alquran.cloud)
+- نص القرآن: [مشروع تنزيل](https://tanzil.net) (CC BY 3.0، دون تغيير في النص)
+- التلاوات: [everyayah.com](https://everyayah.com) ([CC BY-NC 2.5 CA](https://creativecommons.org/licenses/by-nc/2.5/ca/)، للاستعمال غير التجاري)، وحقوق التسجيلات لأصحابها القرّاء
+- التفسير الميسر: مجمع الملك فهد لطباعة المصحف الشريف، عبر [QuranEnc.com](https://quranenc.com/ar/browse/arabic_moyassar)، الإصدار 1.0.1
 - الأذكار: [Seen-Arabic](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB) (رخصة MIT)
 - الأذان: [عاقب عزيز، ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3) (CC0)
 - المدن: [GeoNames](https://www.geonames.org) (CC BY) عبر [Open-Meteo](https://open-meteo.com)
@@ -68,8 +68,8 @@
 
 ## English
 
-**Salati wa Mushafi** is a free Arabic Android app with prayer times and adhan, the full Quran offline, morning and evening adhkar, a qibla compass and a home screen widget. No ads, no account, no tracking.
+**Salati wa Mushafi** is a free Arabic Android app with prayer times and adhan, the full Quran and Tafsir al-Muyassar offline, morning and evening adhkar, a qibla compass and a home screen widget. No ads, no account, no tracking.
 
-**[Download the APK](https://github.com/mohammed-kharroub/salati-wa-mushafi/releases/latest/download/salati-wa-mushafi.apk)** (51 MB, Android 7 or later). Open the file, allow installs from your browser if asked, then choose your city and allow notifications. This is a test version, so compare the times with your mosque.
+**[Download the APK](https://github.com/mohammed-kharroub/salati-wa-mushafi/releases/latest/download/salati-wa-mushafi.apk)** (54 MB, Android 7 or later). Open the file, allow installs from your browser if asked, then choose your city and allow notifications. This is a test version, so compare the times with your mosque.
 
 This repository holds the app download only; the source code is not published here.
